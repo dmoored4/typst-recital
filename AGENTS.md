@@ -76,9 +76,10 @@ Look at the PNG pages for the sizes your change affects; check at least
 `half-letter` (narrowest) and `letter`. The `preview/` folders are ignored by
 git.
 
-If the change affects how things look, run `./docs/screenshots.sh` to
-regenerate the README images (it uses `docs/showcase/*.typ`, whose pages are
-in fixed positions), then check the README captions still describe them.
+If the change affects how things look, run `./docs/update-docs.sh` to
+regenerate the README images (from `docs/showcase/*.typ`, whose pages are in
+fixed positions) and the example PDFs in `docs/examples/`. Then check that
+the README captions and page counts still describe them.
 
 ## Typst notes (version 0.15)
 

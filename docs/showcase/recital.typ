@@ -1,4 +1,4 @@
-// Used by docs/screenshots.sh to make the README images. It is the sample
+// Used by docs/update-docs.sh to make the README images. It is the sample
 // recital (recitals/2027-03-12-spring-recital) cut down so pages are always
 // in the same place: cover = 1, program = 2, texts start on 3.
 // Paper and theme come from the command line.

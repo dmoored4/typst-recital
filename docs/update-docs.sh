@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
-# Regenerates the README images in docs/images/.
-# Run this after changing how the template looks:  ./docs/screenshots.sh
+# Regenerates the README images (docs/images/) and the example PDFs
+# (docs/examples/). Run this after changing how the template looks:
+#   ./docs/update-docs.sh
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
@@ -9,7 +10,7 @@ elif command -v quarto >/dev/null 2>&1; then TYPST=(quarto typst)
 else echo "Install Typst or Quarto first." >&2; exit 1; fi
 
 out=docs/images
-mkdir -p "$out"
+mkdir -p "$out" docs/examples
 
 # shot <file> <page> <output name> [--input key=value ...]
 shot() {
@@ -35,3 +36,13 @@ done
 shot long-text 2 "layout-side-by-side" --input translations=side-by-side
 shot long-text 2 "layout-stacked-1"    --input translations=stacked
 shot long-text 3 "layout-stacked-2"    --input translations=stacked
+
+# Example PDFs linked from the README: the full sample recital, built two ways.
+sample=recitals/2027-03-12-spring-recital/program.typ
+pdf() {
+  local name="$1"; shift
+  "${TYPST[@]}" compile --root . --font-path fonts "$@" "$sample" "docs/examples/$name.pdf"
+  echo "  ✓ docs/examples/$name.pdf"
+}
+pdf spring-recital-half-letter-classic --input paper=half-letter --input theme=classic
+pdf spring-recital-a4-modern           --input paper=a4 --input theme=modern

@@ -23,6 +23,16 @@ The program page, program notes and texts and translations are all
 generated from that list, in program order. **The page size and the look are
 each one word in that first line**, and every combination works.
 
+**See a finished program.** These two PDFs are built from the
+[same recital file](recitals/2027-03-12-spring-recital/program.typ). The only
+differences are the page size and the theme:
+
+- [Half-letter, `classic` theme](docs/examples/spring-recital-half-letter-classic.pdf)
+  (10 pages): cover, program, welcome, program notes, texts and translations,
+  biographies, acknowledgments.
+- [A4, `modern` theme](docs/examples/spring-recital-a4-modern.pdf) (9 pages):
+  the same content on larger pages, so it needs one page fewer.
+
 ## Themes
 
 <table>
@@ -363,8 +373,8 @@ shows the problem.
 - Run `./build.sh recitals/2027-03-12-spring-recital all` and
   `./build.sh recitals/example-a4-modern`. Both must finish without errors
   or warnings. Then check the pages your change affects with `--png`.
-- If you change how things look, run `./docs/screenshots.sh` to update the
-  images in this README.
+- If you change how things look, run `./docs/update-docs.sh` to update the
+  images and example PDFs linked from this README.
 - If you add a command or option, update this README and the templates in
   `db/pieces/`.
 
@@ -389,20 +399,23 @@ lib/                  the template
   paper.typ           page sizes
   themes/             classic.typ, modern.typ: fonts, colours, layout
   labels.typ          every word the template prints
-docs/                 README images and the script that makes them
+docs/images/          screenshots in this README
+docs/examples/        example PDFs linked from this README
+docs/update-docs.sh   rebuilds both
 build.sh              builds PDFs and page previews
 AGENTS.md             guide for AI assistants and contributors
+CLAUDE.md             points Claude Code to AGENTS.md
 ```
 
 ## License
 
 As open as possible:
 
-- **Template code** (`lib/`, `build.sh`, `docs/screenshots.sh`,
+- **Template code** (`lib/`, `build.sh`, `docs/update-docs.sh`,
   `docs/showcase/`): [MIT](LICENSE). Use it for anything; keep the licence
   notice in copies of the code.
 - **Everything else**, including the repertoire database (`db/`), the
-  sample recitals, artwork, documentation and screenshots:
+  sample recitals, artwork, documentation, screenshots and example PDFs:
   [CC0 1.0](LICENSE-DATA), a public-domain dedication. Copy texts,
   translations and notes into any program, commercial or not, with no
   credit required.
