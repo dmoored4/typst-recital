@@ -1,0 +1,50 @@
+kind: song
+title: Zueignung
+catalog: Op. 10, No. 1
+year: 1885
+composer: strauss-r
+poet: gilm
+text-source: from _Letzte Blätter_
+language: de
+
+text: |
+  Ja, du weißt es, teure Seele,
+  Daß ich fern von dir mich quäle,
+  Liebe macht die Herzen krank,
+  Habe Dank.
+
+  Einst hielt ich, der Freiheit Zecher,
+  Hoch den Amethysten-Becher,
+  Und du segnetest den Trank,
+  Habe Dank.
+
+  Und beschworst darin die Bösen,
+  Bis ich, was ich nie gewesen,
+  Heilig, heilig an's Herz dir sank,
+  Habe Dank.
+
+translations:
+  en: |
+    Yes, you know it, dearest soul,
+    how I suffer far from you;
+    love makes the heart sick —
+    thank you.
+
+    Once, a reveller in freedom,
+    I held high the amethyst cup,
+    and you blessed the drink —
+    thank you.
+
+    And you cast out the evil spirits in it,
+    until I, as I had never been before,
+    holy, holy, sank upon your heart —
+    thank you.
+
+translation-credits:
+  en: Sample translation written for this template.
+
+notes: |
+  Strauss was twenty-one when he wrote _Zueignung_ ("Dedication") in 1885,
+  the first of eight settings of poems from Hermann von Gilm's
+  _Letzte Blätter_. Each stanza closes on the same two words, "Habe Dank",
+  and the song builds to its climax on the last of them.

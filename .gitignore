@@ -1,0 +1,9 @@
+# Anything that can't be shared publicly goes in a folder named "private"
+# (db/pieces/private/, db/performers/private/, recitals/private/, ...).
+# Git never uploads these folders; back them up some other way.
+private/
+
+# Built programs and page previews (rebuild with ./build.sh)
+recitals/**/*.pdf
+recitals/**/preview/
+.DS_Store

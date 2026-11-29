@@ -1,0 +1,49 @@
+kind: song
+title: Après un rêve
+catalog: Op. 7, No. 1
+year: 1877
+composer: faure
+poet: bussine
+text-source: after an anonymous Tuscan poem
+language: fr
+
+text: |
+  Dans un sommeil que charmait ton image
+  Je rêvais le bonheur, ardent mirage;
+  Tes yeux étaient plus doux, ta voix pure et sonore,
+  Tu rayonnais comme un ciel éclairé par l'aurore;
+
+  Tu m'appelais, et je quittais la terre
+  Pour m'enfuir avec toi vers la lumière;
+  Les cieux pour nous entr'ouvraient leurs nues,
+  Splendeurs inconnues, lueurs divines entrevues …
+
+  Hélas! hélas, triste réveil des songes!
+  Je t'appelle, ô nuit, rends-moi tes mensonges;
+  Reviens, reviens, radieuse,
+  Reviens, ô nuit mystérieuse!
+
+translations:
+  en: |
+    In a sleep charmed by your image
+    I dreamed of happiness, a burning mirage;
+    your eyes were softer, your voice pure and clear,
+    you shone like a sky lit by the dawn;
+
+    You called to me, and I left the earth
+    to fly away with you toward the light;
+    the heavens parted their clouds for us —
+    unknown splendours, glimpses of divine light …
+
+    Alas! alas, the sad awakening from dreams!
+    I call to you, O night: give me back your illusions;
+    return, return in your radiance,
+    return, O mysterious night!
+
+translation-credits:
+  en: Sample translation written for this template.
+
+notes: |
+  Fauré wrote _Après un rêve_ ("After a dream") around 1877. Romain Bussine,
+  a singing teacher at the Paris Conservatoire, adapted the words from an
+  anonymous Tuscan poem.

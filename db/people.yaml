@@ -1,0 +1,76 @@
+# Composers, poets, librettists and arrangers. Each person is entered once
+# and referred to by their ID (the word before the colon) in piece files.
+#
+# Dates:
+#   born: 1797 / died: 1828    -> (1797–1828)
+#   born: 1962 only            -> (b. 1962)
+#   dates: "c. 1627–1698"      -> printed exactly as written; use this for
+#                                 "c.", "fl.", or anything unusual
+#
+# ID convention: surname in lowercase without accents; add an initial when
+# two people share a surname (strauss-r, strauss-j).
+
+strauss-r:
+  name: Richard Strauss
+  born: 1864
+  died: 1949
+
+gilm:
+  name: Hermann von Gilm
+  born: 1812
+  died: 1864
+
+mackay:
+  name: John Henry Mackay
+  born: 1864
+  died: 1933
+
+handel:
+  name: George Frideric Handel
+  born: 1685
+  died: 1759
+
+minato:
+  name: Nicolò Minato
+  dates: "c. 1627–1698"
+
+stampiglia:
+  name: Silvio Stampiglia
+  born: 1664
+  died: 1725
+
+schumann-r:
+  name: Robert Schumann
+  born: 1810
+  died: 1856
+
+heine:
+  name: Heinrich Heine
+  born: 1797
+  died: 1856
+
+schubert:
+  name: Franz Schubert
+  born: 1797
+  died: 1828
+
+goethe:
+  name: Johann Wolfgang von Goethe
+  born: 1749
+  died: 1832
+
+faure:
+  name: Gabriel Fauré
+  born: 1845
+  died: 1924
+
+bussine:
+  name: Romain Bussine
+  born: 1830
+  died: 1899
+
+traditional:
+  name: Traditional
+
+anonymous:
+  name: Anonymous

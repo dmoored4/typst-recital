@@ -1,0 +1,9 @@
+{
+  // Live preview of recital files with the Tinymist extension.
+  // These make "/db/..." paths and the bundled fonts work in the preview,
+  // and save a PDF next to the file each time it is saved.
+  "tinymist.rootPath": "${workspaceFolder}",
+  "tinymist.fontPaths": ["${workspaceFolder}/fonts"],
+  "tinymist.exportPdf": "onSave",
+  "tinymist.formatterMode": "disable"
+}

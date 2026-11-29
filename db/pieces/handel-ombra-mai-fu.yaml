@@ -1,0 +1,49 @@
+kind: aria
+title: Ombra mai fù
+recitative: Frondi tenere e belle
+opera: Serse
+catalog: HWV 40
+act: 1
+scene: 1
+role: Serse
+year: 1738
+composer: handel
+librettist: [minato, stampiglia]
+text-label: Libretto after
+language: it
+
+text: |
+  Frondi tenere e belle
+  del mio platano amato,
+  per voi risplenda il fato.
+  Tuoni, lampi, e procelle
+  non v'oltraggino mai la cara pace,
+  né giunga a profanarvi austro rapace.
+
+  Ombra mai fù
+  di vegetabile,
+  cara ed amabile,
+  soave più.
+
+translations:
+  en: |
+    Tender and lovely leaves
+    of my beloved plane tree,
+    may fate shine upon you.
+    May thunder, lightning and storms
+    never disturb your precious peace,
+    nor the plundering south wind profane you.
+
+    Never was there shade
+    of any plant
+    more dear and lovely,
+    or more sweet.
+
+translation-credits:
+  en: Sample translation written for this template.
+
+notes: |
+  _Serse_ opens with its hero alone, singing to a plane tree. Handel marked
+  the aria _Larghetto_, but it became famous in the nineteenth century as
+  "Handel's Largo". The role of Serse was written for the castrato
+  Caffarelli and is sung today by mezzo-sopranos and countertenors.

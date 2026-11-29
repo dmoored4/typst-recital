@@ -1,0 +1,36 @@
+# A song cycle or set. Copy to db/pieces/<id>.yaml.
+# Used as  #cycle("schumann-frauenliebe")  for the whole cycle, or
+#          #cycle("schumann-frauenliebe", only: (1, 3, 8))  for a selection.
+#
+# List every song of the cycle in order, even before their texts are typed
+# in, so any selection can be programmed. A selected song with no text yet
+# shows a red reminder in the PDF.
+
+kind: cycle
+title: Cycle Title
+catalog: Op. 42
+year: 1840
+composer: composer-id
+poet: poet-id
+text-source: from _Collection Name_   # optional
+language: de
+
+translation-credits:
+  en: Translation © Translator Name.
+
+notes: |
+  About the cycle as a whole.
+
+movements:
+  - title: First Song Title
+    text: |
+      First line,
+      second line.
+    translations:
+      en: |
+        First line,
+        second line.
+
+  - title: Second Song Title    # text and translation can be added later
+
+  - title: Third Song Title

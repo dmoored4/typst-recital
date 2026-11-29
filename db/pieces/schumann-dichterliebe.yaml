@@ -1,0 +1,103 @@
+kind: cycle
+title: Dichterliebe
+catalog: Op. 48
+year: 1840
+composer: schumann-r
+poet: heine
+text-source: from _Lyrisches Intermezzo_
+language: de
+
+translation-credits:
+  en: Sample translations written for this template.
+
+notes: |
+  Schumann wrote most of his songs in 1840, the year he was finally allowed
+  to marry Clara Wieck. _Dichterliebe_ ("A Poet's Love") sets sixteen poems
+  from Heine's _Lyrisches Intermezzo_, tracing a love affair from the hope
+  of May to bitter disillusion. The piano often has the last word.
+
+# Every song of the cycle is listed so any selection can be programmed.
+# Texts are filled in as songs are performed; a selected song without a
+# text shows a red reminder in the PDF.
+movements:
+  - title: Im wunderschönen Monat Mai
+    text: |
+      Im wunderschönen Monat Mai,
+      Als alle Knospen sprangen,
+      Da ist in meinem Herzen
+      Die Liebe aufgegangen.
+
+      Im wunderschönen Monat Mai,
+      Als alle Vögel sangen,
+      Da hab' ich ihr gestanden
+      Mein Sehnen und Verlangen.
+    translations:
+      en: |
+        In the wondrous month of May,
+        when all the buds were bursting,
+        then in my heart
+        love began to blossom.
+
+        In the wondrous month of May,
+        when all the birds were singing,
+        then I confessed to her
+        my longing and desire.
+
+  - title: Aus meinen Tränen sprießen
+    text: |
+      Aus meinen Tränen sprießen
+      Viel blühende Blumen hervor,
+      Und meine Seufzer werden
+      Ein Nachtigallenchor.
+
+      Und wenn du mich lieb hast, Kindchen,
+      Schenk' ich dir die Blumen all',
+      Und vor deinem Fenster soll klingen
+      Das Lied der Nachtigall.
+    translations:
+      en: |
+        From my tears spring forth
+        many blossoming flowers,
+        and my sighs become
+        a choir of nightingales.
+
+        And if you love me, little one,
+        I'll give you all the flowers,
+        and outside your window shall sound
+        the song of the nightingale.
+
+  - title: Die Rose, die Lilie, die Taube, die Sonne
+  - title: Wenn ich in deine Augen seh'
+  - title: Ich will meine Seele tauchen
+  - title: Im Rhein, im heiligen Strome
+  - title: Ich grolle nicht
+    text: |
+      Ich grolle nicht, und wenn das Herz auch bricht,
+      Ewig verlor'nes Lieb! ich grolle nicht.
+      Wie du auch strahlst in Diamantenpracht,
+      Es fällt kein Strahl in deines Herzens Nacht.
+
+      Das weiß ich längst. Ich sah dich ja im Traume,
+      Und sah die Nacht in deines Herzens Raume,
+      Und sah die Schlang', die dir am Herzen frißt,
+      Ich sah, mein Lieb, wie sehr du elend bist.
+    translations:
+      en: |
+        I bear no grudge, even though my heart is breaking,
+        love lost for ever! I bear no grudge.
+        However you may shine in diamond splendour,
+        no ray falls into the night of your heart.
+
+        I have long known this. I saw you in a dream,
+        and saw the night within your heart,
+        and saw the serpent that gnaws at your heart;
+        I saw, my love, how wretched you truly are.
+  - title: Und wüßten's die Blumen, die kleinen
+  - title: Das ist ein Flöten und Geigen
+  - title: Hör' ich das Liedchen klingen
+  - title: Ein Jüngling liebt ein Mädchen
+  - title: Am leuchtenden Sommermorgen
+  - title: Ich hab' im Traum geweinet
+  - title: Allnächtlich im Traume
+  - title: Aus alten Märchen winkt es
+  - title: Die alten, bösen Lieder

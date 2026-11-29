@@ -1,0 +1,39 @@
+kind: song
+title: Morgen!
+catalog: Op. 27, No. 4
+year: 1894
+composer: strauss-r
+poet: mackay
+language: de
+
+text: |
+  Und morgen wird die Sonne wieder scheinen,
+  Und auf dem Wege, den ich gehen werde,
+  Wird uns, die Glücklichen, sie wieder einen
+  Inmitten dieser sonnenatmenden Erde …
+
+  Und zu dem Strand, dem weiten, wogenblauen,
+  Werden wir still und langsam niedersteigen,
+  Stumm werden wir uns in die Augen schauen,
+  Und auf uns sinkt des Glückes stummes Schweigen …
+
+translations:
+  en: |
+    And tomorrow the sun will shine again,
+    and on the path that I shall take,
+    it will unite us, the happy ones, once more
+    amid this sun-breathing earth …
+
+    And to the shore, wide and blue with waves,
+    we shall descend, quietly and slowly;
+    speechless, we shall look into each other's eyes,
+    and on us will fall the silent hush of happiness …
+
+translation-credits:
+  en: Sample translation written for this template.
+
+notes: |
+  _Morgen!_ is the last of the four songs of Op. 27, which Strauss gave to
+  the soprano Pauline de Ahna as a wedding present in 1894. The piano plays
+  a long, unhurried melody before the voice enters, as if in the middle of
+  a thought.

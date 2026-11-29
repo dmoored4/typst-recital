@@ -1,0 +1,11 @@
+name: Jane Doe
+role: soprano
+photo: jane-doe.svg
+bio: |
+  *Sample biography — replace with the real one.* Jane Doe is a soprano
+  whose repertoire ranges from Handel to new music. She has appeared as a
+  soloist with orchestras and in recital, and is especially devoted to
+  German Lied and French mélodie.
+
+  Bios can have several paragraphs, _italics_ for titles of works, and
+  *bold* where needed.

@@ -1,0 +1,31 @@
+# An aria. Copy to db/pieces/<id>.yaml, e.g. mozart-come-scoglio.yaml.
+# Used in a recital file as  #aria("mozart-come-scoglio")
+
+kind: aria
+title: Aria Title
+recitative: Recitative Title   # optional; printed as "Recitative … Aria"
+opera: Opera Title
+catalog: K. 588                # optional
+act: 1                         # optional; printed as Act I
+scene: 10                      # optional
+role: Fiordiligi               # optional
+year: 1790                     # optional
+composer: composer-id
+librettist: librettist-id      # or a list: [librettist-a, librettist-b]
+text-label: "Libretto:"        # optional; e.g. "Libretto after" when adapted
+language: it
+
+text: |
+  First line,
+  second line.
+
+translations:
+  en: |
+    First line,
+    second line.
+
+translation-credits:
+  en: Translation © Translator Name.
+
+notes: |
+  A few sentences about the aria and where it falls in the opera.

@@ -1,0 +1,12 @@
+# An instrumental piece (no text). Copy to db/pieces/<id>.yaml.
+# Used as  #work("chopin-nocturne-op9-2", note: [Sam Lee, piano])
+
+kind: work
+title: Nocturne in E-flat major
+from: Collection Title         # optional, printed as "from Collection"
+catalog: Op. 9, No. 2
+year: 1832
+composer: composer-id
+
+notes: |
+  Optional program notes.

@@ -1,0 +1,44 @@
+# A song. Copy this file to db/pieces/<id>.yaml and fill it in.
+# The file name (without .yaml) is the ID used in recital files:
+#   #song("brahms-wiegenlied")
+# ID convention: composer-shorttitle, lowercase, no accents.
+#
+# Composer and poet are IDs from db/people.yaml; add new people there first.
+# Lines starting with # are comments. Delete any optional line you don't need.
+
+kind: song
+title: Song Title
+catalog: Op. 1, No. 1          # optional: Op., D., K., BWV, HWV...
+year: 1850                     # optional
+composer: composer-id
+poet: poet-id                  # optional; a list works too: [poet-a, poet-b]
+text-source: from _Collection Name_   # optional, printed after the poet
+language: de                   # de, fr, it, en, ru, es, cs, la, ...
+
+# The sung text. Keep the "|" and indent every line by two spaces.
+# A blank line between stanzas. Plain " and ' are turned into proper quotes.
+text: |
+  First line of the first stanza,
+  second line.
+
+  First line of the second stanza,
+  second line.
+
+# One translation per language, line for line with the text above.
+# If a translated stanza needs fewer lines, add a line with just ~ to keep
+# the two columns lined up.
+translations:
+  en: |
+    Translation of the first line,
+    second line.
+
+    Translation of the second stanza,
+    second line.
+
+# Optional: credit or copyright line printed under the translation.
+translation-credits:
+  en: Translation © Translator Name, used with permission.
+
+# Optional program notes. _italics_ and *bold* work here.
+notes: |
+  A few sentences about the song.

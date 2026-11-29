@@ -1,0 +1,100 @@
+kind: song
+title: Erlkönig
+catalog: D. 328
+year: 1815
+composer: schubert
+poet: goethe
+language: de
+
+text: |
+  Wer reitet so spät durch Nacht und Wind?
+  Es ist der Vater mit seinem Kind;
+  Er hat den Knaben wohl in dem Arm,
+  Er faßt ihn sicher, er hält ihn warm.
+
+  „Mein Sohn, was birgst du so bang dein Gesicht?“
+  „Siehst, Vater, du den Erlkönig nicht?
+  Den Erlenkönig mit Kron' und Schweif?“
+  „Mein Sohn, es ist ein Nebelstreif.“
+
+  „Du liebes Kind, komm, geh mit mir!
+  Gar schöne Spiele spiel' ich mit dir;
+  Manch' bunte Blumen sind an dem Strand,
+  Meine Mutter hat manch gülden Gewand.“
+
+  „Mein Vater, mein Vater, und hörest du nicht,
+  Was Erlenkönig mir leise verspricht?“
+  „Sei ruhig, bleibe ruhig, mein Kind;
+  In dürren Blättern säuselt der Wind.“
+
+  „Willst, feiner Knabe, du mit mir gehn?
+  Meine Töchter sollen dich warten schön;
+  Meine Töchter führen den nächtlichen Reihn,
+  Und wiegen und tanzen und singen dich ein.“
+
+  „Mein Vater, mein Vater, und siehst du nicht dort
+  Erlkönigs Töchter am düstern Ort?“
+  „Mein Sohn, mein Sohn, ich seh' es genau:
+  Es scheinen die alten Weiden so grau.“
+
+  „Ich liebe dich, mich reizt deine schöne Gestalt;
+  Und bist du nicht willig, so brauch' ich Gewalt.“
+  „Mein Vater, mein Vater, jetzt faßt er mich an!
+  Erlkönig hat mir ein Leids getan!“
+
+  Dem Vater grauset's, er reitet geschwind,
+  Er hält in Armen das ächzende Kind,
+  Erreicht den Hof mit Mühe und Not;
+  In seinen Armen das Kind war tot.
+
+translations:
+  en: |
+    Who rides so late through night and wind?
+    It is the father with his child;
+    he holds the boy close in his arm,
+    he grips him safely, he keeps him warm.
+
+    "My son, why do you hide your face in fear?"
+    "Father, don't you see the Erlking?
+    The Erlking with his crown and train?"
+    "My son, it is a wisp of mist."
+
+    "You dear child, come, go with me!
+    I'll play such lovely games with you;
+    many bright flowers grow on the shore,
+    my mother has many golden robes."
+
+    "My father, my father, and don't you hear
+    what the Erlking softly promises me?"
+    "Be calm, stay calm, my child;
+    the wind is rustling in the withered leaves."
+
+    "Will you come with me, my fine boy?
+    My daughters shall wait on you well;
+    my daughters lead the nightly dance,
+    and will rock you and dance and sing you to sleep."
+
+    "My father, my father, and don't you see there
+    the Erlking's daughters in that dark place?"
+    "My son, my son, I see it clearly:
+    it is the old willows gleaming so grey."
+
+    "I love you, your fair form allures me;
+    and if you're not willing, I shall use force."
+    "My father, my father, now he's seizing me!
+    The Erlking has done me harm!"
+
+    The father shudders, he rides swiftly,
+    he holds the moaning child in his arms;
+    he reaches the farm with toil and distress;
+    in his arms the child was dead.
+
+translation-credits:
+  en: Sample translation written for this template.
+
+notes: |
+  Schubert was eighteen when he set Goethe's ballad in 1815, and it was
+  published in 1821 as his Op. 1. One singer plays four characters — the
+  narrator, the frightened boy, the father who reassures him, and the
+  Erlking who lures him away — while the pianist's hammering triplets keep
+  the horse galloping to the very last bars.

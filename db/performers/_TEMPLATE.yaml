@@ -1,0 +1,8 @@
+# Copy this file to db/performers/<id>.yaml (e.g. maria-garcia.yaml).
+# The file name without .yaml is the ID used on the cover and in #bios().
+name: Full Name
+role: soprano                 # voice type or instrument, shown under the name
+photo: full-name.jpg          # optional; put the photo next to this file
+bio: |
+  The biography. Blank lines start new paragraphs. Use _italics_ for
+  titles of works and *bold* where needed.
