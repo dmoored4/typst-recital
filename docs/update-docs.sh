@@ -12,6 +12,10 @@ else echo "Install Typst or Quarto first." >&2; exit 1; fi
 out=docs/images
 mkdir -p "$out" docs/examples
 
+# A fixed creation date makes the PDFs byte-identical between runs, so git
+# only sees a change when the content actually changes.
+export SOURCE_DATE_EPOCH=1767225600   # 2026-01-01
+
 # shot <file> <page> <output name> [--input key=value ...]
 shot() {
   local file="$1" page="$2" name="$3"; shift 3
@@ -36,6 +40,11 @@ done
 shot long-text 2 "layout-side-by-side" --input translations=side-by-side
 shot long-text 2 "layout-stacked-1"    --input translations=stacked
 shot long-text 3 "layout-stacked-2"    --input translations=stacked
+
+# A song cycle: complete, and a selection with its texts.
+shot cycle 1 "cycle-full"            --input cycle=full
+shot cycle 1 "cycle-selection"       --input cycle=selection
+shot cycle 2 "cycle-selection-texts" --input cycle=selection
 
 # Example PDFs linked from the README: the full sample recital, built two ways.
 sample=recitals/2027-03-12-spring-recital/program.typ
